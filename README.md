@@ -19,9 +19,8 @@ This image contains a copy of ESP-IDF and all the tools necessary to **build and
 
 Multiple tags of this image are maintained:
 
-* [v5.4](https://hub.docker.com/r/gfurtadoalmeida/esp32-docker-sonar/tags?page=1&name=v5.4)
-* [v5.5](https://hub.docker.com/r/gfurtadoalmeida/esp32-docker-sonar/tags?page=1&name=v5.5)
-* [v6.0](https://hub.docker.com/r/gfurtadoalmeida/esp32-docker-sonar/tags?page=1&name=v6.0)
+* [v5.5.6](https://hub.docker.com/r/gfurtadoalmeida/esp32-docker-sonar/tags?page=1&name=v5.5.6)
+* [v6.1.1](https://hub.docker.com/r/gfurtadoalmeida/esp32-docker-sonar/tags?page=1&name=v6.1.1)
 
 ## Basic Usage
 
